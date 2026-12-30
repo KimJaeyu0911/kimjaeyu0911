@@ -25,10 +25,7 @@
 - **Language:** Python, C/C++, MATLAB
 - **Robotics:** ROS2, Isaac Sim, CoppeliaSim
 - **Embedded:** ESP32
-- ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=사용자명&layout=compact&theme=radical)
+- ![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=KimJaeyu0911&layout=compact&exclude_repo=arrl-research&hide_border=true&bg_color=000000&title_color=65b1fe&text_color=ffffff)
 
 ## 📬 Contact
 - **Email:** [jaeyu2685@gmail.com](mailto:jaeyu2685@gmail.com)
-
-## 📊 GitHub Stats
-- ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jaeyu-kim&show_icons=true&theme=radical)
