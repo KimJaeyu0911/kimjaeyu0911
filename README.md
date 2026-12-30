@@ -22,7 +22,7 @@
 - 아주대학교 ARRL Lab 학부연구생 (이현범 교수)
 
 ## 🛠 Tech Stack
-- **Language:** ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white), C/C++, MATLAB
+- **Language:** Python, C/C++, MATLAB
 - **Robotics:** ROS2, Isaac Sim, CoppeliaSim
 - **Embedded:** ESP32
 
