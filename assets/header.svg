@@ -5,21 +5,21 @@
   </defs>
   <style>
     text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif}
-    .name{font-size:60px;font-weight:700;fill:#f3f1e7}
-    .sub{font-size:23px;fill:#cfd8c9}
-    .tag{font-size:16px;fill:#93a894}
-    .cand{fill:none;stroke:#7f9a86;stroke-width:2;stroke-dasharray:3 8;stroke-linecap:round;opacity:.75}
+    .name{font-size:60px;font-weight:700;fill:#ffffff}
+    .sub{font-size:23px;fill:#d4d4d4}
+    .tag{font-size:16px;fill:#a3a3a3}
+    .cand{fill:none;stroke:#8a8a8a;stroke-width:2;stroke-dasharray:3 8;stroke-linecap:round;opacity:.75}
   </style>
   <g clip-path="url(#card)">
-    <rect width="1200" height="320" fill="#17261f"/>
-    <g fill="none" stroke="#263d32" stroke-width="1.5">
+    <rect width="1200" height="320" fill="#000000"/>
+    <g fill="none" stroke="#1f1f1f" stroke-width="1.5">
       <path d="M560 340 C650 270 700 300 790 262 S960 250 1040 200 S1160 170 1230 178"/>
       <path d="M600 350 C700 296 760 322 840 288 S1000 278 1080 232 S1180 208 1230 212"/>
       <path d="M680 356 C780 320 830 340 900 314 S1050 304 1120 268 S1190 250 1230 250"/>
       <path d="M600 -10 C660 60 740 30 800 62 S930 30 1000 34 S1120 20 1160 -10"/>
       <path d="M660 -10 C710 28 770 4 820 30 S930 4 980 -10"/>
     </g>
-    <g fill="#3a5547">
+    <g fill="#141414" stroke="#4a4a4a" stroke-width="1.5">
       <ellipse cx="800" cy="215" rx="36" ry="21"/>
       <ellipse cx="925" cy="98" rx="29" ry="17"/>
       <ellipse cx="985" cy="196" rx="42" ry="23"/>
@@ -29,17 +29,17 @@
     <path class="cand" d="M640 250 C700 250 730 222 764 215"/>
     <path class="cand" d="M640 250 C740 268 830 268 890 240 S940 206 946 200"/>
     <path class="cand" d="M640 250 C750 284 880 292 990 256 S1100 222 1130 200"/>
-    <use href="#best" fill="none" stroke="#f0a23b" stroke-width="4" stroke-linecap="round"/>
-    <circle cx="1080" cy="92" r="9" fill="#f0a23b"/>
-    <circle cx="1080" cy="92" r="17" fill="none" stroke="#f0a23b" stroke-width="2"/>
+    <use href="#best" fill="none" stroke="#65b1fe" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="1080" cy="92" r="9" fill="#65b1fe"/>
+    <circle cx="1080" cy="92" r="17" fill="none" stroke="#65b1fe" stroke-width="2"/>
     <text class="tag" x="1080" y="56" text-anchor="middle">goal image</text>
-    <circle cx="640" cy="250" r="6" fill="#f3f1e7"/>
+    <circle cx="640" cy="250" r="6" fill="#ffffff"/>
     <text class="tag" x="640" y="282" text-anchor="middle">current image</text>
     <g>
       <g>
-        <path d="M14 0 L58 -20 L58 20 Z" fill="#f3f1e7" opacity=".16"/>
-        <rect x="-15" y="-11" width="30" height="22" rx="6" fill="#f3f1e7"/>
-        <circle cx="8" cy="0" r="4" fill="#17261f"/>
+        <path d="M14 0 L58 -20 L58 20 Z" fill="#ffffff" opacity=".16"/>
+        <rect x="-15" y="-11" width="30" height="22" rx="6" fill="#ffffff"/>
+        <circle cx="8" cy="0" r="4" fill="#000000"/>
       </g>
       <animateMotion dur="9s" repeatCount="indefinite" rotate="auto" calcMode="spline" keyPoints="0;1;1" keyTimes="0;0.8;1" keySplines=".4 0 .4 1;0 0 1 1"><mpath href="#best"/></animateMotion>
     </g>
