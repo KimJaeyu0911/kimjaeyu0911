@@ -30,4 +30,3 @@
 ## 📬 Contact
 - **Email:** [jaeyu2685@gmail.com](mailto:jaeyu2685@gmail.com)
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=KimJaeyu0911&show_icons=true&hide_rank=true&hide_border=true&bg_color=000000&title_color=65b1fe&icon_color=65b1fe&text_color=ffffff)
