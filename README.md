@@ -1,6 +1,6 @@
 <img src="./assets/header.svg" width="100%" alt="Jaeyu Kim: image-goal robot navigation with world models">
 
-[![Visitors](https://hits.sh/github.com/KimJaeyu0911.svg?label=Visitors&color=2f6f5e&style=flat-square)](https://hits.sh/github.com/KimJaeyu0911/)
+[![Visitors](https://hits.sh/github.com/KimJaeyu0911.svg?label=Visitors&color=3b82f6&style=flat-square)](https://hits.sh/github.com/KimJaeyu0911/)
 
 # Hi, I'm Jaeyu Kim 👋
 
